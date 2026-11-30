@@ -93,4 +93,4 @@ export async function toggleLessonCompletion({
 }: ToggleLessonCompletionParams): Promise<CourseProgress> {
   const progressRef = doc(db, "users", userId, "enrollments", courseId);
 
-  return runTransaction
+  return runTransaction(db, async (transaction) => {
