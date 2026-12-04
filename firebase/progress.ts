@@ -94,4 +94,6 @@ export async function toggleLessonCompletion({
   const progressRef = doc(db, "users", userId, "enrollments", courseId);
 
   return runTransaction(db, async (transaction) => {
-    const progressSnapshot = await transaction.
+    const progressSnapshot = await transaction.get(progressRef);
+
+   
