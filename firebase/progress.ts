@@ -97,4 +97,4 @@ export async function toggleLessonCompletion({
     const progressSnapshot = await transaction.get(progressRef);
 
     const existingData = progressSnapshot.exists()
-      ? 
+      ? progress
